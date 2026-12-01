@@ -1,0 +1,50 @@
+{
+  "repo": "Dell-Precision-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Dell Precision Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Precision Desktop Intel (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "dell",
+    "precision"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Dell/Precision/Precision 3240",
+      "slug": "dell-precision-3240-compact-efi",
+      "title_en": "Dell Precision 3240 Compact",
+      "folder": "Dell-Precision-3240-Compact",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Precision/Precision 3650",
+      "slug": "dell-precision-3650-efi",
+      "title_en": "Dell Precision 3650",
+      "folder": "Dell-Precision-3650",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Precision/Precision 3660",
+      "slug": "dell-precision-3660-efi",
+      "title_en": "Dell Precision 3660",
+      "folder": "Dell-Precision-3660",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Precision/Precision 3620",
+      "slug": "dell-precision-tower-3620-efi",
+      "title_en": "Dell Precision Tower 3620",
+      "folder": "Dell-Precision-Tower-3620",
+      "version": "1.0.8"
+    }
+  ]
+}
