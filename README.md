@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Dell Precision 3240 Compact** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3240-Compact-EFI.7z) · [Details](https://ocboot.com/dell-precision-3240-compact-efi/)
-- **Dell Precision 3650** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3650-EFI.7z) · [Details](https://ocboot.com/dell-precision-3650-efi/)
-- **Dell Precision 3660** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3660-EFI.7z) · [Details](https://ocboot.com/dell-precision-3660-efi/)
-- **Dell Precision Tower 3620** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-Tower-3620-EFI.7z) · [Details](https://ocboot.com/dell-precision-tower-3620-efi/)
+- **Dell Precision 3240 Compact** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3240-Compact-EFI.7z) · [Details](https://ocboot.com/dell-precision-3240-compact-hackintosh-efi/)
+- **Dell Precision 3650** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3650-EFI.7z) · [Details](https://ocboot.com/dell-precision-3650-hackintosh-efi/)
+- **Dell Precision 3660** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3660-EFI.7z) · [Details](https://ocboot.com/dell-precision-3660-hackintosh-efi/)
+- **Dell Precision Tower 3620** — [EFI Download](https://github.com/ocboot/Dell-Precision-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-Tower-3620-EFI.7z) · [Details](https://ocboot.com/dell-precision-tower-3620-hackintosh-efi/)
 
 ## Installation Guide
 
